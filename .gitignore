@@ -1,0 +1,9 @@
+temp/
+\#*\#
+*~
+*.o
+*.a
+*.so
+a.out
+main.c
+coding-style-reports.log
