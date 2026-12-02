@@ -4,6 +4,11 @@ A C linked-list exercise. The project builds a singly linked list from command-l
 
 Completed as part of the Epitech Barcelona minor.
 
+## Techniques covered
+
+- Building a singly linked list from command-line arguments.
+- Traversing the list and reversing it by rewiring pointers.
+
 ## Build and run
 
 These exercises provide functions you can call from a small C test program. Include `mylist.h` and write a `main` that builds a list from arguments, counts it, or reverses it.
